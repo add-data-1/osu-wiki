@@ -3,6 +3,7 @@ on:
   pull_request_target:
     branches:
       - master
+      - new
     types:
       - opened
       - edited
